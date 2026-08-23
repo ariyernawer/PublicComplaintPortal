@@ -1,29 +1,29 @@
-@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+@import 'tailwindcss';
 
-:root {
-  color-scheme: light;
-  background-color: #f3f4f6;
-  color: #111827;
+@theme {
+  --color-space-cadet: #25344F;
+  --color-space-cadet-light: #2e3f60;
+  --color-space-cadet-dark: #0f1a28;
+  --color-slate-gray: #617891;
+  --color-tan: #D5B893;
+  --color-tan-light: #e8d4b8;
+  --color-coffee: #6F4D38;
+  --color-caput: #632024;
 }
 
-*, ::before, ::after {
+* {
   box-sizing: border-box;
 }
 
-html, body, #root {
-  margin: 0;
-  padding: 0;
-  width: 100%;
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0d1520;
+  color: #D5B893;
   min-height: 100vh;
-  background-color: #f3f4f6;
-  color: #111827;
+  margin: 0;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  color: #111827 !important;
-}
-
-input, textarea, select {
-  color: #000000 !important;
-  background-color: #ffffff !important;
+.font-serif-heading {
+  font-family: 'Playfair Display', serif;
 }
